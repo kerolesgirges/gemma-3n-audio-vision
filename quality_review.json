@@ -1,0 +1,81 @@
+{
+  "inputs": {
+    "tutor_id": "T-5029",
+    "group_id": "Group ID-",
+    "session_date": ""
+  },
+  "positive_feedback": [
+    {
+      "comment": "[A] – [Engagement]: The tutor actively engages with the student, asking questions and encouraging participation.",
+      "timestamp": "(00:00:15)"
+    },
+    {
+      "comment": "[B] – [Clarity]: The tutor clearly explains the code and potential issues, using examples and asking clarifying questions.",
+      "timestamp": "(00:00:15)"
+    },
+    {
+      "comment": "[C] – [Preparation]: The tutor demonstrates preparedness by having a clear understanding of the code and the student's problem.",
+      "timestamp": "(00:00:15)"
+    }
+  ],
+  "areas_for_improvement": [
+    {
+      "comment": "[D] – [Pacing – Too Fast]: The tutor's pace could be adjusted to allow more time for the student to understand the concepts.",
+      "timestamp": "(00:00:30)"
+    },
+    {
+      "comment": "[E] – [Involvement – Student Participation]: While the tutor asks questions, there's potential to encourage more active student participation in debugging.",
+      "timestamp": "(00:00:30)"
+    }
+  ],
+  "flags": [
+    {
+      "level": "Yellow",
+      "subcategory": "Pacing",
+      "reason": "The tutor's pace is sometimes too fast, potentially overwhelming the student.",
+      "timestamp": "(00:00:30)"
+    },
+    {
+      "level": "Red",
+      "subcategory": "Engagement",
+      "reason": "The tutor could actively solicit more student input and debugging steps.",
+      "timestamp": "(00:00:30)"
+    }
+  ],
+  "scoring": {
+    "setuup": {
+      "subscores": {},
+      "average": 0,
+      "weighteed": 0
+    },
+    "attitude": {
+      "subscores": {},
+      "average": 0,
+      "weighteed": 0
+    },
+    "preparation": {
+      "subscores": {},
+      "average": 0,
+      "weighteed": 0
+    },
+    "curricuum": {
+      "subscores": {},
+      "average": 0,
+      "weighteed": 0
+    },
+    "teaching": {
+      "subscores": {},
+      "average": 0,
+      "weighteed": 0
+    },
+    "final_weighteed_score_percent": 0
+  },
+  "summary_overview": {
+    "overall_performaance": "Good",
+    "action_plan": [
+      "Encourage more active student participation in debugging.",
+      "Adjust the pace of the session to allow for more time for the student to understand the concepts.",
+      "Review the student's debugging steps and provide more targeted guidance."
+    ]
+  }
+}
